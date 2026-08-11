@@ -1,4 +1,4 @@
-# Zentrum Café Restaurant — Website
+# Zentrum Café Restaurant  Website
 
 A premium, mobile-first informational website for **Zentrum Café Restaurant** in
 **Ramsau am Dachstein, Austria**, built with Next.js (App Router), React,
