@@ -4,7 +4,7 @@ A premium, mobile-first informational website for **Zentrum Café Restaurant** i
 **Ramsau am Dachstein, Austria**, built with Next.js (App Router), React,
 TypeScript and Tailwind CSS.
 
-The site presents the restaurant and its atmosphere, displays the menu, and
+The site presents the Restaurant and its atmosphere, displays the menu, and
 makes it easy for visitors to call, email or get directions. There is no
 online ordering, no user accounts and no database — by design.
 
