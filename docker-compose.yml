@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    container_name: zentrum-cafe
+    ports:
+      - "3010:3000"
+    environment:
+      HOSTNAME: "0.0.0.0"
+      PORT: "3000"
+      NODE_ENV: production
+      NEXT_TELEMETRY_DISABLED: "1"
+    restart: always
